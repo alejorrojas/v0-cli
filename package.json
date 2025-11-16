@@ -1,0 +1,25 @@
+{
+  "name": "v0-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for interacting with the v0 Platform API.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "v0-cli": "./bin/v0-cli.js"
+  },
+  "scripts": {
+    "dev": "node ./bin/v0-cli.js",
+    "lint": "echo \"No lint configured\"",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "jsondiffpatch": "^0.7.3",
+    "prompts": "^2.4.2",
+    "v0-sdk": "^0.8.0"
+  }
+}
